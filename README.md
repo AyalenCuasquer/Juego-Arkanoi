@@ -2,8 +2,6 @@
 
 A Breakout-style **Arkanoid** game for the **Intel 8086**, written in assembly language. It runs in DOSBox with **CGA graphics** (320 × 200, 4 colors) and the **PC Speaker**.
 
-Final Exam (50 %) of **Computer Architecture, 2026-2**. The game is assigned by the last digit of the student ID: **8 → Arkanoid**.
-
 <table>
 <tr>
 <td align="center"><img src="menu.png" width="400" alt="Main menu"><br>Main menu</td>
