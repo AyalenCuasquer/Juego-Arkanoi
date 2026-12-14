@@ -4,11 +4,20 @@ A Breakout-style **Arkanoid** game for the **Intel 8086**, written in assembly l
 
 Final Exam (50 %) of **Computer Architecture, 2026-2**. The game is assigned by the last digit of the student ID: **8 → Arkanoid**.
 
-| | |
-|:---:|:---:|
-| <img src="screenshots/menu.png" width="400" alt="Main menu"><br>Main menu | <img src="screenshots/level1.png" width="400" alt="Level 1"><br>Level 1: the letter D |
-| <img src="screenshots/level3_bricks.png" width="400" alt="Level 3 with cracked bricks"><br>Level 3: bricks that need several hits | <img src="screenshots/joke.png" width="400" alt="Joke screen between levels"><br>An electronics joke between levels |
-| <img src="screenshots/boss.png" width="400" alt="Final boss"><br>Level 5: the final boss | <img src="screenshots/game_over.png" width="400" alt="Game over"><br>Game over screen with the final score |
+<table>
+<tr>
+<td align="center"><img src="menu.png" width="400" alt="Main menu"><br>Main menu</td>
+<td align="center"><img src="level1.png" width="400" alt="Level 1"><br>Level 1: the letter D</td>
+</tr>
+<tr>
+<td align="center"><img src="level3_bricks.png" width="400" alt="Level 3 with cracked bricks"><br>Level 3: bricks that need several hits</td>
+<td align="center"><img src="joke.png" width="400" alt="Joke screen between levels"><br>An electronics joke between levels</td>
+</tr>
+<tr>
+<td align="center"><img src="boss.png" width="400" alt="Final boss"><br>Level 5: the final boss</td>
+<td align="center"><img src="game_over.png" width="400" alt="Game over"><br>Game over screen with the final score</td>
+</tr>
+</table>
 
 ---
 
@@ -35,9 +44,9 @@ This project starts from the **"8086 Assembly – Pong"** tutorial series by **P
 ### What you need
 
 - **DOSBox** 0.74 or newer.
-- **MASM** (`MASM.EXE`, version 5.x) and **LINK** (`LINK.EXE`), the same tools used in the tutorial. They are not included in this repository.
+- Nothing else: this repository already includes **MASM** (`MASM.EXE`) and **LINK** (`LINK.EXE`), the same tools used in the tutorial, and the compiled game (`PONG.EXE`).
 
-Put `PONG.ASM`, `MASM.EXE` and `LINK.EXE` in the same folder, for example `C:\8086`.
+Download the repository (**Code → Download ZIP**), unzip it, and use the folder that contains `PONG.ASM` in the `mount` command below (for example `C:\8086`).
 
 ### Commands (inside DOSBox)
 
@@ -57,6 +66,8 @@ pong
 | `pong` | Runs the game |
 
 Tip: you can add a `;` at the end (`masm /a pong.asm;` and `link pong;`) so MASM and LINK do not ask any questions.
+
+To play without assembling, just run the included `PONG.EXE`: type `pong` after `c:`.
 
 ### Emulator settings
 
@@ -191,9 +202,13 @@ Every instruction in `PONG.ASM` has a comment. The comments are written in Spani
 
 | File | Contents |
 |---|---|
-| `PONG.ASM` | The complete source code |
+| `PONG.ASM` | The complete source code of the game |
+| `PONG.EXE` | The compiled game |
+| `PONG.OBJ` | Object file created by MASM (LINK uses it to make `PONG.EXE`) |
+| `MASM.EXE`, `LINK.EXE` | Assembler and linker used to build the game |
+| `TASM.EXE`, `TD.EXE`, `DEBUG.EXE`, `EDIT.COM`, `EXE2BIN.EXE`, `BIN2HEX.EXE` | Other DOS tools from the tutorial workspace |
+| `menu.png`, `level1.png`, `level3_bricks.png`, `joke.png`, `boss.png`, `game_over.png` | Screenshots used in this README |
 | `README.md` | This file |
-| `screenshots/` | Screenshots used in this README |
 
 ---
 
